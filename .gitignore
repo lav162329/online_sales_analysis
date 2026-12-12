@@ -1,0 +1,12 @@
+# Confidential data
+config.json
+
+# Screenshots
+screenshots/
+Screenshot*
+
+# Python cache
+__pycache__/
+
+# macOS
+.DS_Store
