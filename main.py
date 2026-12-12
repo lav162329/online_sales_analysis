@@ -4,13 +4,10 @@ from product_manager import ProductManager
 
 def main():
     manager = ProductManager()
-    manager.add_product(Product("Laptop", 899.99, 5))
-    manager.add_product(Product("Mouse", 19.99, 40))
-    manager.add_product(Product("Keyboard", 49.99, 25))
-    manager.add_product(Product("Monitor", 179.99, 10))
-
-    manager.show_products()
-    print(f"Total inventory value: {manager.total_value():.2f} EUR")
+    manager.add_product(Product("Gaming laptop", 899.99, 3))
+    manager.add_product(Product("Wireless mouse", 19.99, 30))
+    manager.add_product(Product("Mechanical keyboard", 49.99, 20))
+    manager.add_product(Product("27-inch monitor", 179.99, 8))
 
 
 if __name__ == "__main__":
