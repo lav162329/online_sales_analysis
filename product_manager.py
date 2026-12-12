@@ -15,3 +15,10 @@ class ProductManager:
 
     def total_value(self):
         return sum(product.total_value() for product in self.products)
+
+    def remove_product(self, name):
+        for product in self.products:
+            if product.name.lower() == name.lower():
+                self.products.remove(product)
+                return True
+        return False
